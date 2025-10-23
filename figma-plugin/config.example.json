@@ -1,0 +1,29 @@
+{
+  "apiProvider": "openai",
+  "defaultModel": {
+    "openai": "gpt-4o",
+    "anthropic": "claude-3-7-sonnet-20250219"
+  },
+  "processingOptions": {
+    "temperature": 0.2,
+    "maxTokens": 4000,
+    "detailedAnalysis": true
+  },
+  "componentDefaults": {
+    "autoLayoutEnabled": true,
+    "createDesignTokens": true,
+    "createComponents": true,
+    "componentPrefix": "AI-"
+  },
+  "detectionSettings": {
+    "minConfidence": 0.7,
+    "enableHierarchyDetection": true,
+    "enableStyleExtraction": true,
+    "enableLayoutAnalysis": true
+  },
+  "tokenSettings": {
+    "colorNamingConvention": "semantic",
+    "spacingUnit": "px",
+    "createLocalStyles": true
+  }
+}

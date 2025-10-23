@@ -1,0 +1,22 @@
+{
+  "name": "figma-image-to-component-ai",
+  "version": "1.0.0",
+  "description": "AI-powered Figma plugin that converts UI screenshots to Figma components using GPT-4o or Claude",
+  "main": "code.js",
+  "scripts": {
+    "build": "npm run build:code && npm run build:ui",
+    "build:code": "tsc --project tsconfig.code.json",
+    "build:ui": "tsc --project tsconfig.ui.json",
+    "watch": "concurrently \"npm run watch:code\" \"npm run watch:ui\"",
+    "watch:code": "tsc --project tsconfig.code.json --watch",
+    "watch:ui": "tsc --project tsconfig.ui.json --watch"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@figma/plugin-typings": "^1.90.0",
+    "concurrently": "^8.2.2",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {}
+}
